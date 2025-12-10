@@ -9,3 +9,7 @@
 ```git commit -a -m "création package.json avant install"```
 
 ```npm install next react react-dom```
+
+*Installation de tailwind*
+
+```npm install --save-dev tailwindcss @tailwindcss/postcss postcss autoprefixer```
